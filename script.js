@@ -320,6 +320,11 @@ function resetear() {
   dibujarMalla(); // Redibuja la malla en estado inicial
 }
 
+// Eventos enlazados desde JavaScript para evitar problemas con onclick inline.
+document.getElementById('boton-creditos').addEventListener('click', alternarModoCreditos);
+document.getElementById('boton-resetear').addEventListener('click', resetear);
+document.getElementById('boton-limpiar-creditos').addEventListener('click', limpiarSeleccionCreditos);
+
 cargarProgreso();
 dibujarMalla();
 

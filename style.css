@@ -134,11 +134,22 @@ button:hover {
 /* Modo independiente de conteo de créditos: conserva la paleta original */
 .boton-contenedor {
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 24px;
 }
 
 .boton-contenedor button {
   margin-top: 0;
+  min-width: 175px;
+}
+
+#boton-creditos {
+  background-color: #ca99ab;
+  color: #6f1b3a;
+}
+
+#boton-creditos:hover {
+  background-color: #c15469;
+  color: #f4aec7;
 }
 
 .ramo.modo-conteo {
