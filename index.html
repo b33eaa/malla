@@ -10,8 +10,15 @@
 <h1 class="titulo-principal">malla curricular qyf uv ✧･ﾟ: *✧･ﾟ:*</h1>
 <div id="malla" class="malla"></div>
 <div class="boton-contenedor">
+  <button id="boton-creditos" onclick="alternarModoCreditos()">Contar créditos</button>
   <button onclick="resetear()">Resetear Malla</button>
 </div>
+<aside id="contador-creditos" class="contador-creditos" hidden>
+  <div class="contador-titulo">Conteo de créditos</div>
+  <div><strong id="cantidad-ramos">0</strong> ramos seleccionados</div>
+  <div class="contador-total"><strong id="total-creditos">0</strong> créditos</div>
+  <button class="boton-limpiar" onclick="limpiarSeleccionCreditos()">Limpiar selección</button>
+</aside>
   <script src="script.js"></script>
 </body>
 </html>

@@ -3,7 +3,7 @@ body {
   font-weight: 400;
   background: #d7b1c2;
   padding: 20px;
-}f5dbed
+}
 
 h1 {
   font-weight: 700;
@@ -128,4 +128,105 @@ button:hover {
   justify-content: center;
   align-items: center;
   margin-top: 30px;
+}
+
+
+/* Modo independiente de conteo de créditos: conserva la paleta original */
+.boton-contenedor {
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.boton-contenedor button {
+  margin-top: 0;
+}
+
+.ramo.modo-conteo {
+  display: block;
+  min-height: 0;
+  border: 2px solid transparent;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.ramo-nombre {
+  display: block;
+}
+
+.ramo-creditos {
+  display: block;
+  margin-top: 4px;
+  color: #78244a;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.ramo.modo-conteo:hover {
+  border-color: #b47b90;
+}
+
+.ramo.modo-conteo.credito-seleccionado {
+  background: #7b1d26;
+  color: #f5cddc;
+  border: 2px solid #b47b90;
+}
+
+.ramo.modo-conteo.credito-seleccionado .ramo-creditos {
+  color: #f5cddc;
+}
+
+/* Panel de conteo con los mismos tonos de las columnas de la malla */
+.contador-creditos {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 20;
+  min-width: 210px;
+  padding: 14px 16px;
+  border: 2px solid #b47b90;
+  border-radius: 8px;
+  background: #e6cbda;
+  color: #6f1b3a;
+  box-shadow: 0 4px 10px rgba(70, 20, 42, 0.16);
+  line-height: 1.6;
+}
+
+.contador-creditos[hidden] {
+  display: none;
+}
+
+.contador-titulo {
+  color: #78244a;
+  font-weight: 700;
+  margin-bottom: 5px;
+  text-align: center;
+}
+
+.contador-total {
+  font-size: 20px;
+  font-weight: 700;
+  color: #7b1d26;
+}
+
+.boton-limpiar {
+  width: 100%;
+  margin-top: 10px;
+  padding: 8px 10px;
+  font-size: 13px;
+  background: #ca99ab;
+  color: #6f1b3a;
+}
+
+.boton-limpiar:hover {
+  background: #c15469;
+  color: #f4aec7;
+}
+
+@media (max-width: 600px) {
+  .contador-creditos {
+    right: 10px;
+    bottom: 10px;
+    min-width: 175px;
+    padding: 11px 13px;
+  }
 }
